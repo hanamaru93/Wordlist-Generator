@@ -1,0 +1,3 @@
+Python é incrível!
+Python é usado para segurança.
+Segurança ofensiva usa Python.
